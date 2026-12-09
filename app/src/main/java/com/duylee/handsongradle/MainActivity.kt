@@ -10,7 +10,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.duylee.handsongradle.feature.greeting.Greeting
+import com.duylee.handsongradle.greeting.Greeting
 import com.duylee.handsongradle.ui.theme.HandsonGradleTheme
 
 class MainActivity : ComponentActivity() {

@@ -1,4 +1,4 @@
-package com.duylee.handsongradle.feature.greeting
+package com.duylee.handsongradle.greeting
 
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable

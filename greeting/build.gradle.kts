@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.duylee.handsongradle.feature.greeting"
+    namespace = "com.duylee.handsongradle.greeting"
     compileSdk {
         version = release(37)
     }
