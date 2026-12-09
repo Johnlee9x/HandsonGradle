@@ -35,5 +35,5 @@ ktlint {
 tasks.register("qualityCheck") {
     group = "verification"
     description = "Runs Android Lint, Detekt, and Ktlint checks for this module."
-    dependsOn("lintDebug", "detekt", "ktlintCheck")
+    dependsOn("lintStagingDebug", "detekt", "ktlintCheck")
 }
