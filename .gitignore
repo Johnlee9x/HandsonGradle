@@ -9,6 +9,7 @@
 /.idea/vcs.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
+/.idea/kotlinc.xml
 .DS_Store
 build/
 /captures

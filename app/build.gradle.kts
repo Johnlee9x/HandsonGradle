@@ -3,8 +3,8 @@ import buildlogic.CompilerConfiguration
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
-    alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.compose)
+    id("handson.android.application")
+    id("handson.android.hilt")
 }
 
 android {
@@ -35,9 +35,6 @@ android {
     compileOptions {
         sourceCompatibility = CompilerConfiguration.javaVersion
         targetCompatibility = CompilerConfiguration.javaVersion
-    }
-    buildFeatures {
-        compose = true
     }
 }
 

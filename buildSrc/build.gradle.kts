@@ -6,6 +6,14 @@ plugins {
 }
 
 repositories {
+    google()
     gradlePluginPortal()
     mavenCentral()
+}
+
+dependencies {
+    implementation(libs.android.gradle.plugin)
+    implementation(libs.compose.gradle.plugin)
+    implementation(libs.hilt.gradle.plugin)
+    implementation(libs.ksp.gradle.plugin)
 }
