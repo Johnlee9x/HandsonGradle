@@ -16,7 +16,6 @@ android {
             create(flavor) {
                 dimension = BuildVariantConfig.dimension
                 buildConfigField("String", "ENVIRONMENT", "\"$flavor\"")
-                resValue("string", "greeting_build_environment", flavor)
             }
         }
     }

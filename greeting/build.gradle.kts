@@ -17,6 +17,10 @@ android {
         minSdk = AndroidSdk.minSdk
     }
 
+    productFlavors.configureEach {
+        resValue("string", "greeting_build_environment", name)
+    }
+
     compileOptions {
         sourceCompatibility = CompilerConfiguration.javaVersion
         targetCompatibility = CompilerConfiguration.javaVersion

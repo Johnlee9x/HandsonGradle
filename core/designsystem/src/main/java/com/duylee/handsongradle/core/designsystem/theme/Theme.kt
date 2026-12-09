@@ -1,4 +1,4 @@
-package com.duylee.handsongradle.ui.theme
+package com.duylee.handsongradle.core.designsystem.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
