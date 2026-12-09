@@ -16,4 +16,7 @@ dependencies {
     implementation(libs.compose.gradle.plugin)
     implementation(libs.hilt.gradle.plugin)
     implementation(libs.ksp.gradle.plugin)
+    implementation(libs.kover.gradle.plugin)
+    implementation(libs.detekt.gradle.plugin)
+    implementation(libs.ktlint.gradle.plugin)
 }

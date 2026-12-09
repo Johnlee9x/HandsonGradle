@@ -4,6 +4,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     id("handson.android.library")
+    id("handson.android.quality")
 }
 
 android {

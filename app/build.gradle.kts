@@ -7,6 +7,7 @@ plugins {
     id("handson.android.hilt")
     id("handson.android.data")
     id("handson.android.unit-test")
+    id("handson.android.quality")
 }
 
 android {
