@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+    <title>WebView interaction demo</title>
+    <link rel="stylesheet" href="demo.css">
+    <script src="demo.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>JavaScript counter</h1>
+        <output id="counter" aria-live="polite">0</output>
+        <button id="increment" type="button">Increase counter</button>
+        <button id="close" type="button" disabled>Close screen</button>
+        <p id="bridge-unavailable" hidden>Use the app’s Back button to close this screen.</p>
+    </main>
+</body>
+</html>

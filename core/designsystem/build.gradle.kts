@@ -35,4 +35,5 @@ dependencies {
     api(libs.androidx.compose.ui)
     api(libs.androidx.compose.foundation.layout)
     implementation(libs.androidx.compose.material3)
+    implementation(libs.androidx.webkit)
 }
