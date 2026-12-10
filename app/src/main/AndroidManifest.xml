@@ -2,6 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:name=".HandsonApplication"
         android:allowBackup="true"
@@ -15,6 +17,10 @@
         <meta-data
             android:name="com.duylee.handsongradle.ENVIRONMENT"
             android:value="${handsonEnvironment}" />
+        <activity
+            android:name=".WebViewActivity"
+            android:exported="false"
+            android:label="@string/web_view_title" />
         <activity
             android:name=".MainActivity"
             android:exported="true"

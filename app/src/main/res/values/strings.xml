@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">HandsonGradle</string>
+    <string name="web_view_demo_title">WebView interaction demo</string>
+    <string name="web_view_title">Android documentation</string>
+    <string name="web_view_back">Back</string>
+    <string name="web_view_retry">Retry</string>
+    <string name="web_view_error">Couldn’t load the page.</string>
+    <string name="web_view_blocked">This page can’t be opened here.</string>
+    <string name="web_view_no_browser">No browser is available to open this link.</string>
 </resources>

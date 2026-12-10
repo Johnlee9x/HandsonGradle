@@ -1,0 +1,25 @@
+:root {
+    color-scheme: light dark;
+    font-family: system-ui, sans-serif;
+}
+
+main {
+    display: grid;
+    gap: 1rem;
+    max-width: 24rem;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+h1, p {
+    margin: 0;
+}
+
+output {
+    font-size: 2rem;
+}
+
+button {
+    min-height: 48px;
+    font: inherit;
+}
