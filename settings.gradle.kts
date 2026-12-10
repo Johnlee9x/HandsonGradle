@@ -23,4 +23,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "HandsonGradle"
-include(":app", ":greeting")
+include(":app", ":core:designsystem", ":greeting")

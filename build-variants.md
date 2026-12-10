@@ -52,11 +52,11 @@ Tên các flavor, nhóm `default` và cấu trúc `BuildConfigDefault` là cách
 
 ## Cách HandsonGradle áp dụng mô hình này
 
-HandsonGradle dùng chung năm flavor `dev`, `staging`, `preprod`, `production` và `support` cho `:app` và `:greeting`. Cả hai module đọc danh sách từ [`BuildVariantConfig.kt`](buildSrc/src/main/kotlin/buildlogic/BuildVariantConfig.kt). Khi build `:app:assembleStagingDebug`, Gradle chọn `stagingDebug` của `:greeting` để ghép vào APK.
+HandsonGradle dùng chung năm flavor `dev`, `staging`, `preprod`, `production` và `support` cho `:app`, `:greeting` và `:core:designsystem`. Các module đọc danh sách từ [`BuildVariantConfig.kt`](buildSrc/src/main/kotlin/buildlogic/BuildVariantConfig.kt). Khi build `:app:assembleStagingDebug`, Gradle chọn `stagingDebug` của hai module thư viện để ghép vào APK.
 
 `productionRelease` dùng application ID gốc `com.duylee.handsongradle`. Các flavor khác thêm hậu tố theo tên flavor. Các bản debug thêm `.debug`, nên `stagingDebug` có ID `com.duylee.handsongradle.staging.debug`. Các bản release bật minify và thu gọn tài nguyên. Ký bản phát hành cần cấu hình signing riêng.
 
-Cả hai module nhận `BuildConfig.ENVIRONMENT`. `:app` cũng ghi môi trường vào manifest, còn `:greeting` sinh tài nguyên `greeting_build_environment`. Cấu hình hiện dùng tên flavor để phân biệt môi trường. Endpoint và Firebase cần giá trị riêng của HandsonGradle khi tích hợp dịch vụ.
+Các module nhận `BuildConfig.ENVIRONMENT`. `:app` cũng ghi môi trường vào manifest, còn `:greeting` sinh tài nguyên `greeting_build_environment`. Cấu hình hiện dùng tên flavor để phân biệt môi trường. Endpoint và Firebase cần giá trị riêng của HandsonGradle khi tích hợp dịch vụ.
 
 ```bash
 ./gradlew :app:assembleStagingDebug
@@ -65,4 +65,4 @@ Cả hai module nhận `BuildConfig.ENVIRONMENT`. `:app` cũng ghi môi trườn
 ./gradlew qualityCheck
 ```
 
-`qualityCheck` chạy Android Lint trên `stagingDebug` cùng Detekt và Ktlint cho cả hai module.
+`qualityCheck` chạy Android Lint trên `stagingDebug` cùng Detekt và Ktlint cho cả ba module.
